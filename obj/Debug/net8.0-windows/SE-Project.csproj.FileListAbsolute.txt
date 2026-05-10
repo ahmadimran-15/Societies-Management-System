@@ -1,0 +1,185 @@
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.exe
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.deps.json
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.runtimeconfig.json
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.pdb
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.AssemblyReference.cache
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Properties.Resources.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.GenerateResource.cache
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.AssemblyInfoInputs.cache
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.AssemblyInfo.cs
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.CoreCompileInputs.cache
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.Up2Date
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\refint\SE-Project.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.pdb
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.genruntimeconfig.cache
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\ref\SE-Project.dll
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.SignUp.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.RegisterSociety.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.login.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.ViewSocieties.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.DeleteSociety.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_Societies_Admin.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_Society_president.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Admin_MainScreen.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.President_MainScreen.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.President_SignUp.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Student_MainScreen.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_student.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.President_update.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_Users.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.FeedBack.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.ViewfeedBack.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Add_Members.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.View_Members.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.ViewMember_Student.resources
+C:\Users\mahma\source\repos\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.SignUP_Member.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.AssemblyReference.cache
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\refint\SE-Project.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.pdb
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Add_Members.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Admin_MainScreen.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.DeleteSociety.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.FeedBack.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.login.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.President_MainScreen.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.President_SignUp.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.President_update.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Properties.Resources.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.RegisterSociety.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.SignUp.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.SignUP_Member.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Student_MainScreen.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_Societies_Admin.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_Society_president.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_student.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_Users.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.ViewfeedBack.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.ViewMember_Student.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.ViewSocieties.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.View_Members.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.GenerateResource.cache
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.AssemblyInfoInputs.cache
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.AssemblyInfo.cs
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.CoreCompileInputs.cache
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.exe
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.deps.json
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.runtimeconfig.json
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.pdb
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.Up2Date
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.genruntimeconfig.cache
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\ref\SE-Project.dll
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.EventManagementP.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.add_event.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.update_events.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.delete_event.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.View_Events_by_Students.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Add_Announcement.resources
+C:\Users\OCS\Desktop\SE-Project i21-0790, i20-0790, i21-0867\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.View_Announcements.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.exe
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.deps.json
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.runtimeconfig.json
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\SE-Project.pdb
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.AssemblyReference.cache
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Add_Announcement.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.add_event.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Add_Members.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Admin_MainScreen.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.DeleteSociety.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.delete_event.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.EventManagementP.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.FeedBack.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.login.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.President_MainScreen.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.President_SignUp.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.President_update.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Properties.Resources.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.RegisterSociety.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.SignUp.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.SignUP_Member.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Student_MainScreen.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.update_events.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_Societies_Admin.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_Society_president.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_student.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.Update_Users.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.ViewfeedBack.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.ViewMember_Student.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.ViewSocieties.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.View_Announcements.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.View_Events_by_Students.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE_Project.View_Members.resources
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.GenerateResource.cache
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.AssemblyInfoInputs.cache
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.AssemblyInfo.cs
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.CoreCompileInputs.cache
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.csproj.Up2Date
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\refint\SE-Project.dll
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.pdb
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\SE-Project.genruntimeconfig.cache
+C:\Users\mahma\Downloads\SE-Project\SE-Project\SE-Project\obj\Debug\net8.0-windows\ref\SE-Project.dll

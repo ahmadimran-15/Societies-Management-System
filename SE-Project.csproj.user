@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Add_Announcement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="add_event.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Add_Members.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Admin_MainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DeleteSociety.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="delete_event.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EventManagementP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FeedBack.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="President_MainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="President_update.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SignUP_Member.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Student_MainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="President_SignUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RegisterSociety.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SignUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="update_events.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Update_Societies_Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Update_Society_president.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Update_student.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Update_Users.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewfeedBack.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewMember_Student.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewSocieties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View_Announcements.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View_Events_by_Students.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View_Members.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
